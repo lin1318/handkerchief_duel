@@ -1,0 +1,6 @@
+{
+  "name": "Handkerchief Duel",
+  "description": "Developed a web-based strategic handkerchief game built on a 10-node number line and finite-state machine, implementing real-time two-player gameplay with Socket.io and AI opponents. The game features asymmetric roles—a Dropper strategically decides whether and where to drop the handkerchief, while a Guesser chooses whether to open their eyes to infer the drop, with damage determined by the handkerchief's placement and each player's decisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
